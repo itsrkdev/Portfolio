@@ -97,13 +97,13 @@ export default function Contact() {
                     </div>
                   </div>
 
-                  <div className="info-item">
+                  {/* <div className="info-item">
                     <div className="icon-box"><i className="fa-solid fa-phone"></i></div>
                     <div className="text-box">
                       <label>Phone</label>
                       <span>{info?.phone}</span>
                     </div>
-                  </div>
+                  </div> */}
 
                   <div className="info-item">
                     <div className="icon-box"><i className="fa-solid fa-envelope"></i></div>
